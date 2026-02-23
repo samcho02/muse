@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "activities": ["working", "tired", "happy", "studying"]
+    },
+    {
+      "id": "u2",
+      "activities": ["working", "tired", "studying"]
+    },
+    {
+      "id": "u3",
+      "activities": ["running", "happy", "studying"]
+    },
+    {
+      "id": "u4",
+      "activities": ["working", "tired", "studying"]
+    }
+  ]
+}
