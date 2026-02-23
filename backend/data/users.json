@@ -3,11 +3,11 @@
     {
       "id": "u1",
       "activities": [
-        "working",
         "tired",
         "happy",
         "studying",
-        "running"
+        "running",
+        "working"
       ]
     },
     {
