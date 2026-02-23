@@ -14,17 +14,23 @@ export default function WordSelector({ userId }) {
   };
 
   return (
-    <div>
+    <>
       {Object.entries(WORDS).map(([category, words]) => (
-        <div key={category}>
+        <div key={category} className="word-section">
           <h3>{category}</h3>
-          {words.map((word) => (
-            <button key={word} onClick={() => sendWord(word)}>
-              {word}
-            </button>
-          ))}
+          <div className="word-buttons">
+            {words.map((word) => (
+              <button
+                key={word}
+                className="word-button"
+                onClick={() => sendWord(word)}
+              >
+                {word}
+              </button>
+            ))}
+          </div>
         </div>
       ))}
-    </div>
+    </>
   );
 }

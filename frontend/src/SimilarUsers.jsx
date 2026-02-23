@@ -10,13 +10,21 @@ export default function SimilarUsers({ userId }) {
   }, [userId]);
 
   return (
-    <div>
+    <div className="similar-section">
       <h2>Similar Users</h2>
+      {results.length === 0 && <p>No similar users found.</p>}
       {results.map((user) => (
-        <div key={user.userId}>
-          <p>User: {user.userId}</p>
-          <p>Similarity: {user.similarity.toFixed(2)}</p>
-          <p>Common: {user.commonActivities.join(", ") || "None"}</p>
+        <div key={user.userId} className="user-card">
+          <div className="user-id">User: {user.userId}</div>
+          <div className="similarity-score">
+            Similarity: {user.similarity.toFixed(2)}
+          </div>
+          <div className="common-activities">
+            Common:{" "}
+            {user.commonActivities.length > 0
+              ? user.commonActivities.join(", ")
+              : "None"}
+          </div>
         </div>
       ))}
     </div>

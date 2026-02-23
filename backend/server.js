@@ -40,3 +40,29 @@ app.get("/api/similar/:userId", (req, res) => {
 });
 
 app.listen(5000, () => console.log("Server running on port 5000"));
+
+app.get("/api/graph", (req, res) => {
+  const data = JSON.parse(fs.readFileSync(DATA_FILE));
+
+  const nodes = [];
+  const links = [];
+
+  data.users.forEach((user) => {
+    nodes.push({ id: user.id, type: "user" });
+    console.log("Processing user:", user.id);
+
+    user.activities.forEach((activity) => {
+      console.log(`  Activity: ${activity}`);
+      if (!nodes.find((n) => n.id === activity)) {
+        nodes.push({ id: activity, type: "word" });
+      }
+
+      links.push({
+        source: user.id,
+        target: activity,
+      });
+    });
+  });
+
+  res.json({ nodes, links });
+});
