@@ -2,38 +2,20 @@
   "users": [
     {
       "id": "u1",
-      "activities": [
-        "tired",
-        "happy",
-        "studying",
-        "running",
-        "working"
-      ]
-    },
-    {
-      "id": "u2",
-      "activities": [
-        "working",
-        "tired",
-        "studying"
-      ]
-    },
-    {
-      "id": "u3",
-      "activities": [
-        "working",
-        "tired",
-        "happy",
-        "studying"
-      ]
-    },
-    {
-      "id": "u4",
-      "activities": [
-        "working",
-        "tired",
-        "studying"
-      ]
+      "logs": {
+        "2026-02-23": [
+          "coffee",
+          "running"
+        ],
+        "2026-02-22": [
+          "gym"
+        ],
+        "2026-02-24": [
+          "music",
+          "happy",
+          "working"
+        ]
+      }
     }
   ]
 }

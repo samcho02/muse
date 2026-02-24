@@ -106,3 +106,54 @@ body {
   border-radius: 8px;
   padding: 20px;
 }
+
+.flashcard-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+.flashcard {
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  min-width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.flashcard h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.flashcard-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.choose-btn {
+  background: #2ecc71;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.skip-btn {
+  background: #444;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.choose-btn:hover {
+  opacity: 0.85;
+}
+
+.skip-btn:hover {
+  opacity: 0.85;
+}
